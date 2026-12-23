@@ -701,9 +701,9 @@
 			projectRoot = "";
 			targets = (
 				46AA7BEDF322E624DE3D0B75 /* PrecioLuzApp */,
+				6ED014006D81B918EC5261F9 /* PrecioLuzWidgetExtension */,
 				7875C704CB96C4EF901A5325 /* PrecioLuzAppTests */,
 				32E35F92DD79330EC4DCEE4D /* PrecioLuzAppUITests */,
-				6ED014006D81B918EC5261F9 /* PrecioLuzWidgetExtension */,
 			);
 		};
 /* End PBXProject section */
@@ -1245,7 +1245,7 @@
 			repositoryURL = "https://github.com/pointfreeco/swift-composable-architecture";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 1.9.3;
+				minimumVersion = 1.26.2;
 			};
 		};
 		48F91562AFC17C15B0C50ACE /* XCRemoteSwiftPackageReference "swift-snapshot-testing" */ = {
